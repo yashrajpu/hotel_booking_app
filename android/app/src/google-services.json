@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "618209883991",
+    "project_id": "hotalbookingapp-f7942",
+    "storage_bucket": "hotalbookingapp-f7942.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:618209883991:android:e29b9544826fad39e0f012",
+        "android_client_info": {
+          "package_name": "com.example.hotel_booking"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "618209883991-peps9r040fkk6129pe4nchr513u2ql28.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.hotel_booking",
+            "certificate_hash": "42a3180b29f403d4f7324431efb626f7dc4c966e"
+          }
+        },
+        {
+          "client_id": "618209883991-spgccnba47iut3qhapdltfjvoai425ni.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBSQ6ngczzTZA0ozgMwKJLzC2lhqmFUpag"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "618209883991-spgccnba47iut3qhapdltfjvoai425ni.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "618209883991-ubs08qf55t2ohaur7m3pqbjf5epdfl38.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.hotelBooking"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
